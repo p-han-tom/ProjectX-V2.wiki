@@ -11,6 +11,8 @@ So here is Project X V2! We dropped the old art style because it was difficult t
 
 
 ![](https://i.imgur.com/ttI7lAA.gif)
+
+
 So far, we have implemented basic item and ability functionality.
 
 ### July 20
