@@ -1,5 +1,15 @@
 ## 2020
 
+### August 14
+It's been a long time since our last update! We had decided to take a break from Project X and try something new: join some game jams. We thought that this would be a fun experience and there was a lot we could learn about releasing a full game. Our first game, [Skelascent](https://bootleben.itch.io/skelascent), was made for the ScoreSpace Jam 9 in 72 hours. We ended up 4th highest rated game overall and #1 in aesthetics in around 120 participants. Our second game, [Blast to the Past](https://project-games.itch.io/blast-to-the-past), was made for the Brackeys Jam 2020.2 in 7 days (although we started late so we really only had about 4-5 days). The voting process for Blast to the Past is still ongoing. 
+
+Now we can talk about Project X. The experience we got from the game jams and break from the project opened our eyes and made us rethink a lot of the code structure. We realized that a lot of our old code was inefficient and there were many deep rooted problems that would be difficult to change without a complete refactor of many systems. A lot of problems were caused by our lack of experience with Unity and game development, which we can now see after completing some games. After a discussion, we decided that the best action to take would be to rewrite the entire game from scratch.
+
+
+![](https://i.imgur.com/tLGT1EF.gif)
+So here is Project X V2! We dropped the old art style because it was difficult to animate, as well as some other problems. Our new art style is inspired by Enter the Gungeon and Archvale. We are working on re-implementing the old features, this time using features like Unity's Scriptable Objects, which should make adding new content much easier (Previously, everything from abilities to status effects were monobehaviours). 
+ 
+
 ### July 20
 
 We added a lot of new UI in the past few days. There is now a health bar and a better ability interface. In addition, we have smoother attack animations and more items.
