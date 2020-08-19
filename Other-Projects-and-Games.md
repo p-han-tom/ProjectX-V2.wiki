@@ -1,10 +1,12 @@
-Blast to the Past: Use your Rewinder Technology to rewind yourself and enemies to a previous position. Use this power to solve these puzzles that will test your thinking and platforming skills.
+Blast to the Past: Use your Rewinder Technology to rewind yourself and enemies to a previous position. Use this power to solve these puzzles that will test your thinking and platforming skills. Made in 5 days!
 
-https://project-games.itch.io/blast-to-the-past
-https://github.com/p-han-tom/BrackeysGameJam4
+Game page: https://project-games.itch.io/blast-to-the-past
 
-Skelascent: Help this skeleton escape from the Meat Lord and his sinewy subordinates in the endless Flesh Pit!
+Code: https://github.com/p-han-tom/BrackeysGameJam4
 
-https://bootleben.itch.io/skelascent
-https://github.com/JerryLin1/ScoreSpaceJam9
+Skelascent: Help this skeleton escape from the Meat Lord and his sinewy subordinates in the endless Flesh Pit! Made in 3 days!
+
+Game page: https://bootleben.itch.io/skelascent
+
+Code: https://github.com/JerryLin1/ScoreSpaceJam9
 
