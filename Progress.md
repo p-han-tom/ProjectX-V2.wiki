@@ -1,4 +1,12 @@
 ## 2020
+### August 19
+After pursuing the Scriptable Object route, we realized that both Scriptable Objects and prefabs had their pros and cons. While it may be true that Scriptable Objects may make adding new content much easier down the road through scripting, all of the work instead goes to the initial development of the system. Using Scriptable Objects also could eventually lead to some potential problems that we weren't certain we could solve. We have decided to use a more balanced combination of Scriptable Objects and prefabs.
+
+
+![](https://i.imgur.com/4AUsGyl.gif)
+
+
+Aside from the time spent on Scriptable Objects, we have added a target dummy enemy that can be knocked back, a basic inventory, and a system for passive effects (Picking up the lobster claw causes a target dummy to spawn at the player's location every second!), buffs, and debuffs.
 
 ### August 14
 It's been a long time since our last update! We had decided to take a break from Project X and try something new: join some game jams. We thought that this would be a fun experience and there was a lot we could learn about releasing a full game. Our first game, [Skelascent](https://bootleben.itch.io/skelascent), was made for the ScoreSpace Jam 9 in 72 hours. We ended up 4th highest rated game overall and #1 in aesthetics in around 120 participants. Our second game, [Blast to the Past](https://project-games.itch.io/blast-to-the-past), was made for the Brackeys Jam 2020.2 in 7 days (although we started late so we really only had about 4-5 days). The voting process for Blast to the Past is still ongoing. 
