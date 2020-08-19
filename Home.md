@@ -1,8 +1,8 @@
-Welcome to the ProjectX-V2 wiki!
+### Update
 
-Old ProjectX Repository: https://github.com/JerryLin1/ProjectX/wiki
+This is the new ProjectX repository. Old ProjectX can be found at https://github.com/JerryLin1/ProjectX/wiki. Look to our August. 14 Update on the Progresss page to see why we're using a new repository
 
-Old ProjectW Repository: https://github.com/p-han-tom/projectw
+### Welcome!
 
 We are two high school students who, like many others, enjoy playing video games. However, making a video game has always seemed like an impossible task to us due to the unbelievable complexity and commitment associated with it. Over the years, we have gradually acquired programming skills through competitive programming competitions, extra-curricular classes, and recently, co-op placements at software engineering firms. So, after many years of imagining and asking ourselves if we could do it, we have finally decided to give it a shot now that we have some of the skills necessary to tackle this herculean task. Project W is a passion project that has really been several years in the making, and we hope to learn how to make a polished video game by the end of it.
 
