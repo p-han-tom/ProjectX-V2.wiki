@@ -1,6 +1,6 @@
-Joint game jam account: https://project-games.itch.io
-Tom's game jam account: https://p-han-tom.itch.io
-Jerry's game jam account: https://bootleben.itch.io
+* Joint game jam account: https://project-games.itch.io
+* Tom's game jam account: https://p-han-tom.itch.io
+* Jerry's game jam account: https://bootleben.itch.io
 
 ### Blast to the Past
 Use your Rewinder Technology to rewind yourself and enemies to a previous position. Use this power to solve these puzzles that will test your thinking and platforming skills. Made in 5 days!
