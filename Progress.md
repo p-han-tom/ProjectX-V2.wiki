@@ -7,6 +7,7 @@ Now we can talk about Project X. The experience we got from the game jams and br
 
 
 ![](https://i.imgur.com/tLGT1EF.gif)
+
 So here is Project X V2! We dropped the old art style because it was difficult to animate, as well as some other problems. Our new art style is inspired by Enter the Gungeon and Archvale. We are working on re-implementing the old features, this time using features like Unity's Scriptable Objects, which should make adding new content much easier (Previously, everything from abilities to status effects were monobehaviours).
 
 
