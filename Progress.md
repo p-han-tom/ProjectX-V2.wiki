@@ -3,7 +3,7 @@
 ![](https://i.imgur.com/ntkBxjd.gif)
 
 
-The sprout is a passive item that increases the size of your melee attacks (because it is growing?)
+The sprout is a passive item that increases the size of your melee attacks. 
 
 ### August 19
 After pursuing the Scriptable Object route, we realized that both Scriptable Objects and prefabs had their pros and cons. While it may be true that Scriptable Objects may make adding new content much easier down the road through scripting, all of the work instead goes to the initial development of the system. Using Scriptable Objects also could eventually lead to some potential problems that we weren't certain we could solve. We have decided to use a more balanced combination of Scriptable Objects and prefabs.
