@@ -1,4 +1,35 @@
 ## 2020
+### August 26
+![](https://i.imgur.com/2obCdv1.gif)
+
+
+First attempt at dungeon generation. This generation uses a 2D array to represent the dungeon, with each cell representing a room. At start, all cells are marked as filled, which means that they are just walls. A random cell is chosen to be the starting room, and the player is placed in it. The drunken walker method is then used to create the rooms. A "drunken walker" starts at the starting room, and repeatedly moves in a random direction, marking each cell to be a random prefabricated room it stores in a list as it walks by. After an X number of times, they stop. In the above gif, the dungeons are generated with 2 drunken walkers, each with a lifespan of 4 rooms. 
+
+
+After the rooms are marked, the generator iterates through each cell. The prefabricated rooms are stored as sprites. The generator iterates through each pixel, placing down a wall tile if the pixel is black, or a ground tile if the pixel is white. 
+
+
+![](https://i.imgur.com/XoU0Mg4.png)
+
+
+This is an example of a sprite that would be used. Other colors can easily be used to represent things like items or enemies.
+
+
+Finally, each room is checked for adjacent rooms and if there is one, a connection is made between them.
+
+
+This method has a lot of problems that we weren't happy with. Every room had to fit in a cell, which meant that they all had to be roughly the same size and shape, and the rooms all had to fit in the grid. Additionally, the simplicity of the drunken walkers meant that it would be hard to implement more dynamic designs into the system. 
+
+
+Because of these two factors, we are going to try a different generation method that can solve this problems.
+
+
+![](https://i.imgur.com/8zrJko6.gif)
+
+
+On a side note, these rule tiles will dynamically see what is around them and change their sprite to match. There are still some problems, but nothing that can't be fixed.
+
+
 ### August 21
 ![](https://i.imgur.com/ntkBxjd.gif)
 
