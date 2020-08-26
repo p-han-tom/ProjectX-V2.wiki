@@ -18,7 +18,7 @@ This is an example of a sprite that would be used. Other colors can easily be us
 Finally, each room is checked for adjacent rooms and if there is one, a connection is made between them.
 
 
-This method has a lot of problems that we weren't happy with. Every room had to fit in a cell, which meant that they all had to be roughly the same size and shape, and the rooms all had to fit in the grid. Additionally, the simplicity of the drunken walkers meant that it would be hard to implement more dynamic designs into the system. 
+This method has a lot of problems that we weren't happy with. Every room had to fit in a cell, which meant that they all had to be roughly the same size and shape, and the rooms all had to fit in the grid. Additionally, the simplicity of the drunken walkers meant that it would be hard to implement more dynamic designs into the system (To guarantee that a room is accessible, rooms always connect to all adjacent rooms, which can be boring). 
 
 
 Because of these two factors, we are going to try a different generation method that can solve this problems.
