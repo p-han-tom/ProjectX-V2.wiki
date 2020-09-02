@@ -1,4 +1,12 @@
 ## 2020
+
+### September 1
+![](https://i.imgur.com/kUNR7vj.gif)
+
+
+Second attempt at dungeon generation. For this version, we wanted to explore what our game would look and feel like if we used an open world approach to world generation rather than a room-by-room dungeon layout. This method of generation uses "chunks" which are large empty boxes filled with spawn points where random structures can spawn. First, the world is filled with large structures such as houses in order to prevent overlap with smaller, less important structures. After all large structures are randomly spawned, more decorative structures like trees or rocks are scattered across the map. Every spawn point also has a collider surrounding it which detects if a structure has already been placed over it to prevent structures from overlapping the same space.
+
+
 ### August 26
 ![](https://i.imgur.com/2obCdv1.gif)
 
